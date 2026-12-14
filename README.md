@@ -1,4 +1,4 @@
-# InmoAudit — MVP 0.1
+# InmoAudit — MVP 0.2
 Aplicación estática de auditoría de viviendas entre medianeras. Sin dependencias ni servidor.
 
 ## Publicar
@@ -16,4 +16,5 @@ Fichas múltiples, checklist de siete ámbitos, simulación hipotecaria, gastos 
 ## Prueba local
 `python3 -m http.server 8000` desde esta carpeta y abrir http://localhost:8000. Para validar sintaxis: `node --check app.js && node --check sw.js`.
 
-GitHub Pages enabled
+## M00 — Notas y planificación (V0.2)
+Notas globales o vinculadas a inmuebles, categorías, búsqueda, fijación, tareas editables, plantillas, navegación a módulos y TXT. Los enlaces no trasladan automáticamente datos al expediente. El JSON V2 incluye notas; la importación V1 conserva notas existentes (revisar vínculos si se sustituyen inmuebles). Mantener la misma URL para conservar datos. Antes de actualizar, exportar una copia V1. Los datos no se sincronizan entre dispositivos. Validación sintáctica realizada; pruebas en navegador y PWA pendientes por restricciones del entorno.
