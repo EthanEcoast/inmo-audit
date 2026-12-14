@@ -15,3 +15,5 @@ Fichas múltiples, checklist de siete ámbitos, simulación hipotecaria, gastos 
 
 ## Prueba local
 `python3 -m http.server 8000` desde esta carpeta y abrir http://localhost:8000. Para validar sintaxis: `node --check app.js && node --check sw.js`.
+
+GitHub Pages enabled
